@@ -1,7 +1,7 @@
 scrcpy 3.3.4 <https://github.com/Genymobile/scrcpy>
 INFO: ADB device found:
 INFO:     -->   (usb)  4f33544a4f4e3498                device  SM_N960N
-C:\Users\phs54\AppData\Local\Microsoft\WinGet\Packages\Genymobile.scrcpy_Microsoft.Winget.Source_8wekyb3d8bbwe\scrcpy-win64-v3.3.4\scrcpy-server: 1 file pushed, 0 skipped. 194.1 MB/s (90980 bytes in 0.000s)
+C:\Users\phs54\AppData\Local\Microsoft\WinGet\Packages\Genymobile.scrcpy_Microsoft.Winget.Source_8wekyb3d8bbwe\scrcpy-win64-v3.3.4\scrcpy-server: 1 file pushed, 0 skipped. 34.7 MB/s (90980 bytes in 0.003s)
 [server] INFO: Device: [samsung] samsung SM-N960N (Android 10)
 [server] WARN: Audio disabled: it is not supported before Android 11
 INFO: Renderer: direct3d
